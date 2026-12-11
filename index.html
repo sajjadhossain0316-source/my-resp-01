@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Surprise for Lamisha 💗</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Floating Decorations -->
+    <div class="decorations">
+        <span class="balloon balloon-one">🎈</span>
+        <span class="balloon balloon-two">🎈</span>
+        <span class="balloon balloon-three">🎈</span>
+
+        <span class="heart heart-one">💗</span>
+        <span class="heart heart-two">💕</span>
+        <span class="heart heart-three">✨</span>
+        <span class="heart heart-four">🌸</span>
+    </div>
+
+
+    <!-- Welcome Screen -->
+    <main class="welcome-screen" id="welcomeScreen">
+
+        <div class="top-label">
+            ✨ A SPECIAL DAY FOR SOMEONE SPECIAL ✨
+        </div>
+
+        <div class="hero-content">
+
+            <div class="small-decoration">🎀</div>
+
+            <h1>
+                Hey, <span>Lamishuu!</span>
+            </h1>
+
+            <h2>
+                Happy Birthday! 🎂
+            </h2>
+
+            <p class="description">
+                আজকের দিনটা একটু বেশি Special,
+                কারণ আজকের দিনটা তোমার! 💗
+            </p>
+
+            <p class="sub-description">
+                Someone has prepared a little surprise for you...
+            </p>
+
+            <div class="gift-icon">
+                🎁
+            </div>
+
+            <button class="start-button" id="startButton">
+                Start My Surprise
+                <span>→</span>
+            </button>
+
+            <p class="bottom-note">
+                Made with lots of love & little bit of magic ✨
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- Birthday Screen (Coming Next) -->
+    
+<!-- Birthday Celebration Screen -->
+
+<section class="birthday-screen hidden" id="birthdayScreen">
+
+    <div class="celebration-card">
+
+        <div class="party-label">
+            🎉 IT'S YOUR SPECIAL DAY 🎉
+        </div>
+
+        <h1 class="birthday-title">
+            Happy Birthday,
+            <span>Lamishuu!</span> 💗
+        </h1>
+
+        <p class="birthday-description">
+            আজ তোমার দিন! So smile, shine and celebrate! ✨
+        </p>
+
+
+        <!-- Birthday Cake -->
+
+        <div class="cake-container">
+
+            <!-- Candles -->
+
+            <div class="candles">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                    <div class="wick"></div>
+                </div>
+
+            </div>
+
+
+            <!-- Cake Layers -->
+
+            <div class="cake">
+
+                <div class="cake-top"></div>
+
+                <div class="cake-layer layer-one"></div>
+
+                <div class="cake-layer layer-two"></div>
+
+                <div class="cake-base"></div>
+
+            </div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+
+        <!-- Candle Instruction -->
+
+        <p class="candle-instruction" id="candleInstruction">
+            🕯️ Close your eyes and make a wish!
+        </p>
+
+
+        <!-- Blow Button -->
+
+        <button class="blow-button" id="blowButton">
+            💨 Blow the Candles
+        </button>
+
+
+        <!-- Birthday Wish -->
+
+        <div class="birthday-wish hidden" id="birthdayWish">
+
+            <div class="wish-icon">💖✨</div>
+
+            <h2>Make a Wish, Lamishuu!</h2>
+
+            <p>
+                May all your dreams come true. 
+                তোমার জীবনের প্রতিটি দিন আনন্দে ভরে উঠুক।
+                Keep smiling and keep shining! 🌸
+            </p>
+
+            <button class="continue-button" id="continueButton">
+                Continue to Your Surprise →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Confetti Container -->
+
+    <div id="confettiContainer"></div>
+
+
+    <!-- Music Player -->
+
+    <audio id="birthdayMusic" loop>
+        <source src="music/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton">
+        🎵 Play Music
+    </button>
+
+    <div class="music-note">
+        A little melody for your special day 💗
+    </div>
+
+</section>
+
+
+<!-- MILESTONE 4: PERSONAL SURPRISE -->
+
+<section id="surpriseScreen" class="surprise-screen hidden">
+
+    <div class="heart-decoration">💗 ✨ 💕</div>
+
+    <div class="message-card">
+
+        <p class="small-heading">A Little Something For You 💌</p>
+
+        <h1>Dear Lamishuu! 🌸</h1>
+
+        <p class="birthday-message">
+            Happy Birthday to someone truly special! 💖
+
+            তোমার প্রতিটি দিন হোক হাসি, আনন্দ আর সুন্দর মুহূর্তে ভরা।
+            জীবনের প্রতিটি স্বপ্ন পূরণ হোক, আর সবসময় এভাবেই হাসিখুশি থেকো।
+
+            May your life be filled with endless happiness,
+            beautiful memories and countless reasons to smile.
+
+            You deserve all the happiness in the world! 🥹💗
+        </p>
+
+        <p class="ending-text">
+            Stay happy, stay blessed! 🌷
+        </p>
+
+        <div class="photo-gallery">
+            <h2>Beautiful Memories 📸</h2>
+
+            <div class="gallery-images">
+                <img src=" saj2.jpeg" alt="Memory 1">
+                <img src="saj3.jpeg" alt="Memory 2">
+                <img src="saj4.jpeg" alt="Memory 3">
+            </div>
+        </div>
+
+        <button id="finalContinueButton">
+    Open Your Final Surprise 🎁
+</button>
+
+        <p class="final-text">With lots of love! 💕</p>
+
+    </div>
+
+</section>
+
+<!-- MILESTONE 5: PHOTO LIGHTBOX -->
+
+<div id="photoLightbox" class="photo-lightbox hidden">
+
+    <button id="closeLightbox" class="close-lightbox">✕</button>
+
+    <button id="prevPhoto" class="gallery-nav">❮</button>
+
+    <img id="lightboxImage" src="" alt="Beautiful Memory">
+
+    <button id="nextPhoto" class="gallery-nav">❯</button>
+
+</div>
+
+<!-- MILESTONE 6: FINAL SECRET SURPRISE -->
+
+<section id="finalSurprise" class="final-surprise hidden">
+
+    <div class="final-card">
+
+        <p class="final-subtitle">One Last Surprise For You 💗</p>
+
+        <h1>A Little Gift For Lamishuu!</h1>
+
+        <p class="gift-instruction">Tap the gift to open it 🎁</p>
+
+        <div id="giftBox" class="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-body"></div>
+            <div class="gift-ribbon"></div>
+            <div class="gift-bow">🎀</div>
+        </div>
+
+        <div id="secretLetter" class="secret-letter hidden">
+
+            <div class="letter-icon">💌</div>
+
+            <h2>Dear Lamishuu,</h2>
+
+            <p>
+                I know life hasn't always been easy for you.
+                Sometimes, certain memories stay with us longer
+                than we expect. And that's okay.
+
+                You don't have to forget everything overnight,
+                and you don't have to pretend that nothing ever happened.
+
+                But remember one thing:
+
+                <strong>You deserve peace, not confusion.
+                You deserve happiness, not endless overthinking.</strong>
+
+                Sometimes, moving forward doesn't mean you have
+                forgotten someone. It simply means you've decided
+                not to go back to something that once hurt you.
+
+                Never feel guilty for choosing yourself.
+                Your feelings matter, your decisions matter,
+                and your peace matters.
+
+                I hope this new year of your life brings you
+                beautiful memories, genuine happiness and countless
+                reasons to smile.
+
+                You are enough, just as you are. 💗
+
+                Keep smiling, Lamishuu.
+                The best chapters of your life may still be waiting
+                to be written. 🌷
+            </p>
+            <h4>You beloved</h4>
+            <h4>Tonoy</h4>
+
+            <h3>Happy Birthday Once Again! 🎂</h3>
+
+            <p class="letter-footer">With lots of care & best wishes 💕</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+
+</html>
